@@ -1,0 +1,1 @@
+import{Mn as e}from"./vendor-three-Cnu8fQ30.js";function t(t){return t instanceof e}export{t};
